@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "carepath-twin"
+version = "1.0.0"
+description = "Bi-directional multi-scale healthcare digital twin for service operations, Sequential Monte Carlo assimilation, patient trajectory rescue, and equity-constrained treatment routing."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+  {name = "João Rocha-Gomes", email = "jngomes@med.up.pt"},
+  {name = "Sandeep Pirbhulal"},
+  {name = "Habtamu Abie"},
+]
+keywords = [
+  "healthcare digital twin",
+  "discrete-event simulation",
+  "sequential Monte Carlo",
+  "causal inference",
+  "conformal prediction",
+  "stepped mental healthcare",
+  "health equity",
+]
+dependencies = [
+  "numpy>=1.26.0",
+  "scipy>=1.11.0",
+  "pandas>=2.2.0",
+  "pyarrow>=15.0.0",
+  "scikit-learn>=1.4.0",
+  "statsmodels>=0.14.0",
+  "simpy>=4.1.0",
+  "matplotlib>=3.9.0",
+  "seaborn>=0.13.0",
+]
+
+[project.optional-dependencies]
+api = [
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.27.0",
+  "pydantic>=2.10.0",
+  "pydantic-settings>=2.5.0",
+  "sqlalchemy>=2.0.25",
+  "python-dotenv>=1.0.0",
+  "httpx>=0.26.0",
+  "requests>=2.31.0",
+  "python-multipart>=0.0.9",
+]
+dev = [
+  "pytest>=8.0.0",
+  "python-docx>=1.1.0",
+  "pymupdf>=1.24.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/jonugos/pdtx-digital-twin"
+Repository = "https://github.com/jonugos/pdtx-digital-twin"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,114 @@
+name: Daily ETL Pipeline
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+    inputs:
+      enable_fhir_sandbox:
+        description: "Enable staging FHIR sandbox ingestion"
+        required: false
+        default: "false"
+      fhir_base_url:
+        description: "FHIR base URL for staging pulls"
+        required: false
+        default: "https://r4.smarthealthit.org"
+      fhir_resource_type:
+        description: "FHIR resource type to ingest"
+        required: false
+        default: "Observation"
+      fhir_count:
+        description: "FHIR _count request size"
+        required: false
+        default: "100"
+
+permissions:
+  contents: read
+  logs: read
+
+env:
+  PYTHON_VERSION: "3.10"
+
+jobs:
+  etl:
+    runs-on: ubuntu-latest
+    name: Data Ingestion and Feature Engineering
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r backend/requirements.txt
+        timeout-minutes: 10
+
+      - name: Create data directories
+        run: |
+          mkdir -p data/raw
+          mkdir -p data/processed
+          mkdir -p logs
+
+      - name: Run ETL pipeline
+        run: |
+          python -m backend.services.etl.data_ingester
+        timeout-minutes: 15
+        env:
+          LOG_LEVEL: INFO
+          ETL_ENABLE_FHIR_SANDBOX: ${{ github.event.inputs.enable_fhir_sandbox || 'false' }}
+          FHIR_SANDBOX_BASE_URL: ${{ github.event.inputs.fhir_base_url || 'https://r4.smarthealthit.org' }}
+          FHIR_SANDBOX_RESOURCE_TYPE: ${{ github.event.inputs.fhir_resource_type || 'Observation' }}
+          FHIR_SANDBOX_COUNT: ${{ github.event.inputs.fhir_count || '100' }}
+
+      - name: Verify output files
+        run: |
+          echo "=== ETL Output Files ==="
+          ls -lh data/processed/ || echo "No processed files found"
+          echo "=== Raw Data Files ==="
+          ls -lh data/raw/ || echo "No raw files found"
+
+      - name: Check data quality
+        run: |
+          python << 'PY'
+          import pandas as pd
+          from pathlib import Path
+
+          processed_dir = Path("data/processed")
+          if processed_dir.exists():
+              for parquet_file in processed_dir.glob("*.parquet"):
+                  df = pd.read_parquet(parquet_file)
+                  print(f"\n[OK] {parquet_file.name}: {len(df)} rows, {len(df.columns)} columns")
+                  print(f"   Columns: {', '.join(df.columns[:5])}...")
+                  print(f"   Missing values: {df.isnull().sum().sum()}/{len(df) * len(df.columns)}")
+          else:
+              print("[WARN] No processed data directory found")
+          PY
+        continue-on-error: true
+
+      - name: Upload artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: etl-data-${{ github.run_number }}
+          path: |
+            data/processed/
+            logs/
+          retention-days: 30
+
+      - name: Log completion
+        if: success()
+        run: |
+          echo "[OK] ETL pipeline completed successfully at $(date -u +'%Y-%m-%dT%H:%M:%SZ')"
+
+      - name: Log failure
+        if: failure()
+        run: |
+          echo "[FAIL] ETL pipeline failed at $(date -u +'%Y-%m-%dT%H:%M:%SZ')"
+          exit 1

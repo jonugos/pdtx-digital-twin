@@ -1,0 +1,42 @@
+{
+  "title": "CarePath Digital Twin: Bi-Directional Multi-Scale Simulation, Assimilation, and Equity-Constrained Treatment Routing for Stepped Healthcare",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Rocha-Gomes, João",
+      "orcid": "0000-0002-8306-4952",
+      "affiliation": "RISE-Health, Faculty of Medicine, University of Porto, Alameda Prof. Hernâni Monteiro, 4200-319 Porto, Portugal; Norwegian Computing Center (Norsk Regnesentral), Oslo, Norway"
+    },
+    {
+      "name": "Pirbhulal, Sandeep",
+      "orcid": "0000-0003-0843-8974",
+      "affiliation": "Norwegian Computing Center (Norsk Regnesentral), Oslo, Norway"
+    },
+    {
+      "name": "Abie, Habtamu",
+      "orcid": "0000-0003-0866-5050",
+      "affiliation": "Norwegian Computing Center (Norsk Regnesentral), Oslo, Norway"
+    }
+  ],
+  "description": "<p>Open-source Python companion library (carepath_twin), typed FastAPI runtime, interactive React cockpit, harmonized seven-source public NHS England Talking Therapies, MHSDS, OHID Profile 50, and ClinicalTrials.gov datasets, and experimental benchmark reproduction suite for bi-directional multi-scale healthcare digital twins, Sequential Monte Carlo assimilation, patient trajectory rescue filtering, and equity-constrained treatment routing. This work received funding from the European Union via the oc3-2025-TES-01 Open Call issued and implemented by the ENFIELD (European Lighthouse to Manifest Trustworthy and Green AI) project under Grant Agreement No. 101120657, and from the Research Council of Norway through the SFI Norwegian Centre for Cybersecurity in Critical Sectors (NORCICS) under Project No. 310105 and the International Alliance for Strengthening Cybersecurity and Privacy in Healthcare (CybAlliance) under Project No. 337316.</p>",
+  "keywords": [
+    "healthcare digital twin",
+    "discrete-event simulation",
+    "sequential Monte Carlo",
+    "causal inference",
+    "conformal prediction",
+    "stepped mental healthcare",
+    "health equity"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/jonugos/pdtx-digital-twin",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ]
+}

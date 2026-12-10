@@ -1,0 +1,28 @@
+{
+    "include": [
+        "src",
+        "backend"
+    ],
+    "exclude": [
+        "**/node_modules",
+        "**/__pycache__",
+        "**/.*",
+        "data",
+        "java",
+        "notebooks",
+        "frontend",
+        "**/build",
+        "**/dist",
+        "**/*.db"
+    ],
+    "pythonVersion": "3.11",
+    "pythonPlatform": "Windows",
+    "typeCheckingMode": "basic",
+    "reportMissingImports": "warning",
+    "reportMissingTypeStubs": false,
+    "useLibraryCodeForTypes": true,
+    "autoSearchPaths": true,
+    "stubPath": "",
+    "venvPath": "",
+    "verboseOutput": false
+}

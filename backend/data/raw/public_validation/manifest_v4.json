@@ -1,0 +1,187 @@
+{
+  "generated_at_utc": "2026-02-20T00:34:24.474866+00:00",
+  "dataset_scope": "public_validation_extended",
+  "datasets": {
+    "nhs_wlmds": {
+      "source_url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/02/WLMDS-Demographics-Timeseries-to-25-January-2026-v1.csv",
+      "raw_file": {
+        "path": "backend/data/raw/public_validation/wlmds_demographics_timeseries.csv",
+        "exists": true,
+        "downloaded": false,
+        "bytes": 266282,
+        "sha256": "65648073d5d41de0a60719e1ab1a8764a1ca01f7a0e1af02d535e67a6477bf89"
+      },
+      "processed_file": {
+        "path": "backend/data/processed/nhs_wlmds_indicators.parquet",
+        "exists": true,
+        "downloaded": false,
+        "bytes": 41667,
+        "sha256": "3281036ec6a1fa88c1a275521a8b6c1514b09c4f008e1b51656810190837e9d1",
+        "rows": 5700,
+        "error": ""
+      }
+    },
+    "bpi_challenge": {
+      "source_url": "https://data.4tu.nl/file/35ed7122-966a-484e-a0e1-749b64e3366d/864493d1-3a58-47f6-ad6f-27f95f995828",
+      "raw_file": {
+        "path": "backend/data/raw/public_validation/bpi_challenge_2019.xes",
+        "exists": true,
+        "downloaded": false,
+        "bytes": 728558522,
+        "sha256": "af63bc687fc4152f2123b05c3af7772b37ef3fce2d3f67f812666c9e356baae7"
+      },
+      "processed_file": {
+        "path": "backend/data/processed/bpi_challenge_events.parquet",
+        "exists": true,
+        "downloaded": false,
+        "bytes": 16075983,
+        "sha256": "ac6c8d2efe3b1e4f7e315112f725ff213527d9a97488e2f253ad3c9668c8f3ad",
+        "rows": 1595923,
+        "error": ""
+      }
+    },
+    "nhs_ae": {
+      "source_url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/02/January-2026-CSV-S6H81b.csv",
+      "raw_file": {
+        "path": "backend/data/raw/public_validation/nhs_ae_attendances_latest.csv",
+        "exists": true,
+        "downloaded": false,
+        "bytes": 29188,
+        "sha256": "ebb0286a84715f6f6af196f4ef7836bdfc246841ba69eb7c1613a3003c82104b"
+      },
+      "processed_file": {
+        "path": "backend/data/processed/nhs_ae_attendances_latest.parquet",
+        "exists": true,
+        "downloaded": false,
+        "bytes": 31657,
+        "sha256": "08948f11ef0572149ca54d1ea247313390ec2402fa432a583198679579f316d4",
+        "rows": 198,
+        "error": ""
+      }
+    },
+    "nhs_uec_beds": {
+      "source_url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/02/Web-File-Timeseries-UEC-Daily-SitRep-P4zp0E.xlsx",
+      "raw_file": {
+        "path": "backend/data/raw/public_validation/nhs_uec_beds_daily_sitrep_latest.xlsx",
+        "exists": true,
+        "downloaded": false,
+        "bytes": 1756472,
+        "sha256": "c4affe5635664d5f53e5a81481dd583f773d8ad8b66119ae193604e20131b825"
+      },
+      "processed_file": {
+        "path": "backend/data/processed/nhs_uec_beds_daily_sitrep_latest.parquet",
+        "exists": true,
+        "downloaded": false,
+        "bytes": 149757,
+        "sha256": "fea34f5aef9ea8e83677eae86a09a3834c486451a7e139a59c7c3d05c7cd8608",
+        "rows": 11422,
+        "error": ""
+      }
+    },
+    "nhs_rtt_full_csv": {
+      "source_url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/02/Full-CSV-data-file-Dec25-ZIP-4M-6jPlxd.zip",
+      "raw_file": {
+        "path": "backend/data/raw/public_validation/nhs_rtt_full_extract_latest.zip",
+        "exists": true,
+        "downloaded": false,
+        "bytes": 3580339,
+        "sha256": "7fb3dbdea5f33a02abb4fc0a6df5a3858e0e7c19c45f3d28f3c9b561a9d13985"
+      },
+      "processed_file": {
+        "path": "backend/data/processed/nhs_rtt_full_extract_latest.parquet",
+        "exists": true,
+        "downloaded": false,
+        "bytes": 5323208,
+        "sha256": "5c32659d9ed1f5ed340eacf87d584a29663bde22fdea7a7b445e3fac2413d6b0",
+        "rows": 179805,
+        "error": ""
+      },
+      "extracted_csv_file": {
+        "path": "backend/data/raw/public_validation/nhs_rtt_full_extract_latest.csv",
+        "exists": true,
+        "downloaded": false,
+        "bytes": 83494789,
+        "sha256": "13887386329ba37e00b80543d167219528db718ab466f158da4b76a305ff097f"
+      }
+    },
+    "sepsis_cases": {
+      "source_url": "https://data.4tu.nl/file/33632f3c-5c48-40cf-8d8f-2db57f5a6ce7/643dccf2-985a-459e-835c-a82bce1c0339",
+      "raw_file": {
+        "path": "backend/data/raw/public_validation/sepsis_cases_event_log.xes.gz",
+        "exists": true,
+        "downloaded": false,
+        "bytes": 202508,
+        "sha256": "709c52340306415952811b9b9c5dc6bcc8f8d47d583eba39df9a538459dc543a"
+      },
+      "processed_file": {
+        "path": "backend/data/processed/sepsis_cases_events.parquet",
+        "exists": true,
+        "downloaded": false,
+        "bytes": 192280,
+        "sha256": "a79447f22401c1e5c10770cb556e4fc4ff228ebb91b40becb53e0038bdd02695",
+        "rows": 15214,
+        "error": ""
+      },
+      "decompressed_xes_file": {
+        "path": "backend/data/raw/public_validation/sepsis_cases_event_log.xes",
+        "exists": true,
+        "downloaded": false,
+        "bytes": 5441435,
+        "sha256": "b501d2063678b9471e3cb1be04d961f924ae5be6ecc8154701bb57a24c7ae0ab"
+      }
+    }
+  },
+  "rebuild_status": {
+    "requested": false,
+    "dataset_rebuilt": {}
+  },
+  "auxiliary_raw_files": {
+    "nhs_rtt_full_csv_extracted": {
+      "path": "backend/data/raw/public_validation/nhs_rtt_full_extract_latest.csv",
+      "exists": true,
+      "downloaded": false,
+      "bytes": 83494789,
+      "sha256": "13887386329ba37e00b80543d167219528db718ab466f158da4b76a305ff097f"
+    },
+    "sepsis_cases_decompressed": {
+      "path": "backend/data/raw/public_validation/sepsis_cases_event_log.xes",
+      "exists": true,
+      "downloaded": false,
+      "bytes": 5441435,
+      "sha256": "b501d2063678b9471e3cb1be04d961f924ae5be6ecc8154701bb57a24c7ae0ab"
+    }
+  },
+  "manual_download_files": {
+    "nhs_talking_therapies": {
+      "path": "backend/data/raw/public_validation/nhs_talking_therapies_annual.zip",
+      "exists": true,
+      "downloaded": false,
+      "bytes": 5009381,
+      "sha256": "7c3dbd55e04e03d34398237a67565a3493034d717050753b1288f2eb4d7eb46d"
+    },
+    "nhs_mhsds_timeseries": {
+      "path": "backend/data/raw/public_validation/mhsds_time_series.zip",
+      "exists": true,
+      "downloaded": false,
+      "bytes": 27375158,
+      "sha256": "6de1444fb24fa9755b68dc84e2d272d141c86e5c4156669469b0cbb69f7bf16b"
+    }
+  },
+  "notes": {
+    "core_claim_scope": [
+      "nhs_wlmds",
+      "bpi_challenge"
+    ],
+    "extension_downloaded": [
+      "nhs_ae",
+      "nhs_uec_beds",
+      "nhs_rtt_full_csv",
+      "sepsis_cases"
+    ],
+    "manual_download_required": [
+      "nhs_talking_therapies",
+      "nhs_mhsds_timeseries"
+    ],
+    "processing_errors": {}
+  }
+}

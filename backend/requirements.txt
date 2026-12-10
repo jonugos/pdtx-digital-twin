@@ -1,0 +1,28 @@
+# Core Backend Dependencies
+fastapi>=0.115.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.10.0
+pydantic-settings>=2.5.0
+
+# Database - SQLite for dev (no PostgreSQL required)
+sqlalchemy>=2.0.25
+
+# Simulation & Data Science
+simpy>=4.1.0
+numpy>=1.26.0
+scipy>=1.11.0
+scikit-learn>=1.4.0
+pandas>=2.2.0
+pyarrow>=15.0.0
+matplotlib>=3.9.0
+seaborn>=0.13.0
+statsmodels>=0.14.0
+
+# Utilities
+python-dotenv>=1.0.0
+httpx>=0.26.0
+requests>=2.31.0
+python-multipart>=0.0.9
+
+# Test/verification tooling
+pytest>=8.0.0
