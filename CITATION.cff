@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use CarePath Digital Twin, please cite this software archive and associated studies."
+title: "CarePath: Bi-Directional Multi-Scale Digital Twin for Stepped Healthcare"
+type: software
+version: "1.0.0"
+date-released: "2026-12-10"
+url: "https://github.com/jonugos/pdtx-digital-twin"
+doi: "10.5281/zenodo.25074348"
+authors:
+  - family-names: "Rocha-Gomes"
+    given-names: "João"
+    orcid: "https://orcid.org/0000-0002-8306-4952"
+    email: "jngomes@med.up.pt"
+    affiliation: "RISE-Health, Faculty of Medicine, University of Porto, Alameda Prof. Hernâni Monteiro, 4200-319 Porto, Portugal; Norwegian Computing Center (Norsk Regnesentral), Oslo, Norway"
+  - family-names: "Pirbhulal"
+    given-names: "Sandeep"
+    orcid: "https://orcid.org/0000-0003-0843-8974"
+    affiliation: "Norwegian Computing Center (Norsk Regnesentral), Oslo, Norway"
+  - family-names: "Abie"
+    given-names: "Habtamu"
+    orcid: "https://orcid.org/0000-0003-0866-5050"
+    affiliation: "Norwegian Computing Center (Norsk Regnesentral), Oslo, Norway"
+repository-code: "https://github.com/jonugos/pdtx-digital-twin"
+keywords:
+  - healthcare digital twin
+  - discrete-event simulation
+  - causal inference
+  - conformal prediction
+  - stepped mental healthcare
+  - Sequential Monte Carlo
+license: "MIT"

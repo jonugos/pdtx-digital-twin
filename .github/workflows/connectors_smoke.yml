@@ -1,0 +1,39 @@
+name: Connectors smoke test
+
+on:
+  workflow_dispatch: {}
+  pull_request:
+  push:
+    paths:
+      - 'scripts/data_connectors/**'
+      - '.github/workflows/**'
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Install deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r backend/requirements.txt
+      - name: Connector contract tests
+        run: |
+          python -m pytest \
+            backend/tests/test_nhs_england_stats_connector.py \
+            backend/tests/test_data_ingester_fhir.py \
+            backend/services/etl/tests/test_public_dataset_policy.py \
+            backend/services/etl/tests/test_connectivity_probe.py \
+            -q
+      - name: Socrata connector help
+        run: python scripts/data_connectors/socrata_connector.py --help
+      - name: WHO connector help
+        run: python scripts/data_connectors/who_gho_connector.py --help
+      - name: FHIR connector help
+        run: python scripts/data_connectors/fhir_sandbox_connector.py --help
+      - name: Synthea helper help
+        run: python scripts/data_connectors/synthea_runner.py --help

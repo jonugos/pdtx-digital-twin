@@ -1,0 +1,43 @@
+{
+    "files.watcherExclude": {
+        "**/node_modules/**": true,
+        "**/data/**": true,
+        "**/java/**": true,
+        "**/__pycache__/**": true,
+        "**/dist/**": true,
+        "**/build/**": true,
+        "**/.git/**": true,
+        "**/notebooks/**": true,
+        "**/*.db": true
+    },
+    "search.exclude": {
+        "**/node_modules": true,
+        "**/data": true,
+        "**/java": true,
+        "**/__pycache__": true,
+        "**/dist": true,
+        "**/build": true,
+        "**/notebooks": true,
+        "**/*.db": true
+    },
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/*.pyc": true,
+        "**/node_modules": true
+    },
+    "python.analysis.exclude": [
+        "**/node_modules/**",
+        "**/data/**",
+        "**/java/**",
+        "**/notebooks/**",
+        "**/__pycache__/**",
+        "**/dist/**",
+        "**/build/**"
+    ],
+    "python.analysis.autoSearchPaths": true,
+    "python.analysis.diagnosticMode": "openFilesOnly",
+    "python.analysis.useLibraryCodeForTypes": true,
+    "typescript.tsdk": "frontend/node_modules/typescript/lib",
+    "typescript.disableAutomaticTypeAcquisition": false,
+    "typescript.preferences.includePackageJsonAutoImports": "on"
+}

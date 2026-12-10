@@ -1,0 +1,160 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Virtual environments
+.env
+.env.local
+.env.*.local
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyright / Pylance
+.pyright/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+notebooks/
+!notebooks/
+!notebooks/*
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# VS Code (keep project settings but exclude user)
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# ===========================
+# Large data directories
+# ===========================
+data/synthea_output/
+data/raw/
+backend/data/raw/*
+!backend/data/raw/README.md
+!backend/data/raw/public_validation/
+backend/data/raw/public_validation/*
+!backend/data/raw/public_validation/.gitkeep
+!backend/data/raw/public_validation/manifest_v4.json
+
+# Large JAR files (Synthea is 170MB)
+*.jar
+
+# Bundled JDK (language servers don't need to index this)
+java/
+
+# ===========================
+# Database files
+# ===========================
+*.db
+*.sqlite
+*.sqlite3
+
+# ===========================
+# Node.js
+# ===========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Build outputs
+frontend/dist/
+frontend/build/
+frontend/audit-screenshots/
+
+# ===========================
+# OS files
+# ===========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ===========================
+# Logs
+# ===========================
+*.log
+logs/
+
+
+# ===========================
+# Agent / IDE internal directories
+# ===========================
+.agent/
+.licenses/
+
+# ===========================
+# Local manuscript, submission workspaces & generated figure outputs (never track in public companion repo)
+# ===========================
+paper/
+outputs/
+scripts/audit_two_papers.py
+scripts/build_submission_packages.py
