@@ -8,7 +8,14 @@
     {
       "name": "Rocha-Gomes, João",
       "orcid": "0000-0002-8306-4952",
-      "affiliation": "RISE-Health, Faculty of Medicine, University of Porto, Alameda Prof. Hernâni Monteiro, 4200-319 Porto, Portugal; Norwegian Computing Center (Norsk Regnesentral), Oslo, Norway"
+      "affiliations": [
+        {
+          "name": "RISE-Health, Faculty of Medicine, University of Porto, Alameda Prof. Hernâni Monteiro, 4200-319 Porto, Portugal"
+        },
+        {
+          "name": "Norwegian Computing Center (Norsk Regnesentral), Oslo, Norway"
+        }
+      ]
     },
     {
       "name": "Pirbhulal, Sandeep",

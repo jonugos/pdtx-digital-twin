@@ -1,6 +1,8 @@
 # CarePath Digital Twin (`carepath_twin`)
 
-Companion open-source Python software package, typed FastAPI runtime, interactive React cockpit, harmonized seven-source public empirical dataset archive, and benchmark reproduction suite for bi-directional multi-scale healthcare digital twins and equity-constrained stepped-care routing (`v1.0.0`).
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25074609.svg)](https://doi.org/10.5281/zenodo.25074609)
+
+Companion open-source Python software package, typed FastAPI runtime, interactive React cockpit, harmonized seven-source public empirical dataset archive, and benchmark reproduction suite for bi-directional multi-scale healthcare digital twins and equity-constrained stepped-care routing (`v1.0.0`, Zenodo DOI: `https://doi.org/10.5281/zenodo.25074609`).
 
 > **Authors:** João Rocha-Gomes, MD, MSc (`jngomes@med.up.pt`, ORCID `0000-0002-8306-4952`; RISE-Health, Faculty of Medicine, University of Porto, Alameda Prof. Hernâni Monteiro, 4200-319 Porto, Portugal & Norwegian Computing Center), Sandeep Pirbhulal (ORCID `0000-0003-0843-8974`; Norwegian Computing Center), and Habtamu Abie (ORCID `0000-0003-0866-5050`; Norwegian Computing Center).
 

@@ -5,6 +5,7 @@ type: software
 version: "1.0.0"
 date-released: "2026-12-10"
 url: "https://github.com/jonugos/pdtx-digital-twin"
+doi: "10.5281/zenodo.25074609"
 authors:
   - family-names: "Rocha-Gomes"
     given-names: "João"
